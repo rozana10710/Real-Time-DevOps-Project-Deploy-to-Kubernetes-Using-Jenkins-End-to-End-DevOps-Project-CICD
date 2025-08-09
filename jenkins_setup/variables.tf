@@ -71,7 +71,7 @@ variable "slave_ami" {
 }
 variable "slave_instance_type" {
   type        = string
-  default     = "t3.medium"
+  default     = "t3.small"
 }
 
 variable "jenkins_slave_volume" {

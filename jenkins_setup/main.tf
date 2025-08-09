@@ -35,4 +35,5 @@ module "jenkins_slave" {
   key_name  = var.key_name
   volume_size        = var.jenkins_slave_volume
   security_group_ids = [module.sg.sg_id]
+  user_data          = file("${path.module}/scripts/setup_slave.sh")
 }
