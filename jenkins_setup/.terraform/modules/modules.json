@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"jenkins_master","Source":"./modules/ec2-instance","Dir":"modules/ec2-instance"},{"Key":"jenkins_slave","Source":"./modules/ec2-instance","Dir":"modules/ec2-instance"},{"Key":"sg","Source":"./modules/security_group","Dir":"modules/security_group"},{"Key":"vpc","Source":"./modules/vpc","Dir":"modules/vpc"}]}
